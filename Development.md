@@ -1,3 +1,5 @@
+# Developer set up instructions
+
 Make sure you have a [recent version of R](https://cloud.r-project.org/) (>= 4.0.0) installed.
 Though not required, [RStudio](https://www.rstudio.com/products/rstudio/download/) is recommended as an IDE,
 as it has good support for R package development and Shiny.
@@ -38,3 +40,23 @@ as it has good support for R package development and Shiny.
     ```
 
 The `dev/02_dev.R` script contains a few helper functions to get you started.
+
+
+# Coding style
+
+We'll mainly follow the [tidyverse style guide](https://style.tidyverse.org/).
+The [`{styler}`](https://styler.r-lib.org/index.html) package can be used to automatically format R code to this style,
+by regularly running
+
+```r
+styler::style_pkg()
+```
+
+within the project directory.
+It's also recommended to install [`{lintr}`](https://github.com/r-lib/lintr) and regularly run
+
+```r
+lintr::lint_package()
+```
+
+(or have it [run automatically in your IDE](https://lintr.r-lib.org/articles/editors.html)).
