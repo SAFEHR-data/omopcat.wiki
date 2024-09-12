@@ -1,5 +1,3 @@
-# Set up
-
 Make sure you have a [recent version of R](https://cloud.r-project.org/) (>= 4.0.0) installed.
 Though not required, [RStudio](https://www.rstudio.com/products/rstudio/download/) is recommended as an IDE,
 as it has good support for R package development and Shiny.
