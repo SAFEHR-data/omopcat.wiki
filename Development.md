@@ -41,6 +41,26 @@ as it has good support for R package development and Shiny.
 
 The `dev/02_dev.R` script contains a few helper functions to get you started.
 
+## Install pre-commit
+
+We use the [pre-commit](https://pre-commit.com/) framework to run automated checks before committing code.
+To set this up locally, follow the steps below.
+
+1. Make sure you have `pre-commit` installed on your machine, [installation instructions here](https://pre-commit.com/#installation)
+1. Install the [`precommit` R package](https://github.com/lorenzwalthert/precommit) from within R with
+   ```r
+   install.packages("precommit")
+   ```
+1. Initialise `precommit` in your local repo, from within R
+   ```r
+   # once in every git repo either
+   # * after cloning a repo that already uses pre-commit or
+   # * if you want introduce pre-commit to this repo
+   precommit::use_precommit()
+   ```
+
+For more information on the available hooks for R, see the [`precommit` documentation](https://lorenzwalthert.github.io/precommit/articles/precommit.html).
+
 
 # Updating the `renv` lockfile
 
