@@ -53,10 +53,7 @@ To set this up locally, follow the steps below.
    ```
 1. Initialise `precommit` in your local repo, from within R
    ```r
-   # once in every git repo either
-   # * after cloning a repo that already uses pre-commit or
-   # * if you want introduce pre-commit to this repo
-   precommit::use_precommit()
+   precommit::use_precommit(config_source = "./.pre-commit-config.yaml")
    ```
 
 For more information on the available hooks for R, see the [`precommit` documentation](https://lorenzwalthert.github.io/precommit/articles/precommit.html).
