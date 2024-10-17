@@ -31,7 +31,9 @@ We require the following files to be present:
 
 ```
 data/prod_data
-├── calypso_concepts.parquet
-├── calypso_monthly_counts.parquet
-└── calypso_summary_stats.parquet
+├── omopcat_concepts.parquet
+├── omopcat_monthly_counts.parquet
+└── omopcat_summary_stats.parquet
 ```
+
+The `scripts/create_prod_data.R` script can be used to generate these files, given a configured database connection with an OMOP extract.
