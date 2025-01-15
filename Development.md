@@ -6,7 +6,7 @@ as it has good support for R package development and Shiny.
 
 1. Clone this repository
 
-    - Either with `git clone git@github.com:SAFEHR-data/omop-data-catalogue.git`
+    - Either with `git clone https://github.com/SAFEHR-data/omopcat.git`
     - Or by creating [a new project in RStudio from version control](https://docs.posit.co/ide/user/ide/guide/tools/version-control.html#creating-a-new-project-based-on-a-remote-git-or-subversion-repository)
 
 1. You will also need some packages installed on your OS for the next stage to work. If you don't perform this step the next stage will tell you (gradually) which packages to install, but it will be quicker if you install them ahead of time. The packages you need are as follows:
