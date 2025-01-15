@@ -12,6 +12,7 @@ as it has good support for R package development and Shiny.
 1. You will also need some packages installed on your OS for the next stage to work. If you don't perform this step the next stage will tell you (gradually) which packages to install, but it will be quicker if you install them ahead of time. The packages you need are as follows:
     - For Ubuntu/Debian: `libcurl4-openssl-dev libfontconfig1-dev libharfbuzz-dev libfribidi-dev libfreetype6-dev libpng-dev libtiff5-dev libjpeg-dev libxml2-dev`
 
+1. Open navigate to `preprocessing` directory and open the `omopcat.preprocesssing.Rproj` file in Rstudio
 1. Install [`{renv}`](https://rstudio.github.io/renv/index.html) and restore the project library by running the following from an R console in the project directory:
 
     ```r
