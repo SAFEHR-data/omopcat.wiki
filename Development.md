@@ -1,6 +1,6 @@
 # Developer set up instructions
 
-Make sure you have a [recent version of R](https://cloud.r-project.org/) (>= 4.0.0) installed.
+Make sure you have a [recent version of R](https://cloud.r-project.org/) (>= 4.0.0) installed. The current workflow are being tested on R 4.6.2. 
 Though not required, [RStudio](https://www.rstudio.com/products/rstudio/download/) is recommended as an IDE,
 as it has good support for R package development and Shiny.
 
